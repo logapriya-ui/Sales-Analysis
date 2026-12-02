@@ -56,6 +56,7 @@ Limitations
 This is a 1,000-order sample, so category rankings and month-wise trends can change on the full dataset.
 The last month (Aug 2018) is incomplete, so it should not be read as a sales drop.
 The reasons for peaks (such as Black Friday) are possible explanations, not proven by this data.
+
 Folder structure
 olist_sales_analysis_project
 ├── data/        sampled CSV files
